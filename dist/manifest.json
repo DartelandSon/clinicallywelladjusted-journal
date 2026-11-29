@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "https://clinicallywelladjusted.com",
-  "release": "44b34cea90a55823ff65e7d740ab98f2b7aaf3c4b2f41e98b07f59d10b3e5537",
+  "release": "95ad56c73d26332f4d7d9d8af8f006961bf964fef69a0f4acdc733e1b40a41e0",
   "files": [
     {
       "path": "2024/12/15/solving-e-polution-one-repair-at-a-time-because-sanity-is-overrated/index.html",
@@ -59,6 +59,11 @@
       "sha256": "1eeb3357b9e9e03df052d4674d336abd40531e6e724f3d44632d2a20a28d4cbb"
     },
     {
+      "path": "2026/11/29/the-second-reason/index.html",
+      "bytes": 5938,
+      "sha256": "83ff9469b2a014eb803b3d12c900c1ca5a77c490def863b32d73a99b1a3db339"
+    },
+    {
       "path": "404.html",
       "bytes": 2365,
       "sha256": "1bb811ace70f28f157cd7e7324d3017b5991b38d04633fe0df4cf25b13d36c69"
@@ -70,8 +75,8 @@
     },
     {
       "path": "archive/index.html",
-      "bytes": 10305,
-      "sha256": "8061bc0894f55332f1c5785b852aca080da9d438b84f74e9fbfd7ee3208a8707"
+      "bytes": 10842,
+      "sha256": "cc222f01cbf692881aabd76cb3487324c31df26a1ff7960378a6137c7ff280ce"
     },
     {
       "path": "assets/favicon.svg",
@@ -100,8 +105,8 @@
     },
     {
       "path": "feed.xml",
-      "bytes": 5929,
-      "sha256": "5f41c22de821f85849c65b883a227f526d86efdbdddcad460057bee3bb5d05b3"
+      "bytes": 6325,
+      "sha256": "39e043b9bfc8d2429325f2f40e5e4e75aca5f5ea5409dade74c03178843bb8c9"
     },
     {
       "path": "google7807d41d479e3865.html",
@@ -110,8 +115,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 6817,
-      "sha256": "d5e6326eb4a935656aebe4a5fae0976c5266ae1db39c62f8bbe673b12590563a"
+      "bytes": 6726,
+      "sha256": "d5614f8d419c23f6a395bc6d641f8343079c413cf6e03464e6143830960da01a"
     },
     {
       "path": "publication-check.json",
@@ -125,13 +130,13 @@
     },
     {
       "path": "search-index.json",
-      "bytes": 29521,
-      "sha256": "120301d79d0222f9892f78363015acfae7236eda7c8be9181d8ccc6be3e44828"
+      "bytes": 32308,
+      "sha256": "ab5c3a1a4d1c12aaafaab7b312782234b88cf26a28afe8934eedada2c056e2c6"
     },
     {
       "path": "sitemap.xml",
-      "bytes": 1546,
-      "sha256": "32f7609e30f48b64f8f9f575bfbdfa18ab68e30e77ad685f4941ebfec8bf22bd"
+      "bytes": 1632,
+      "sha256": "21aab01bf405b810a99c768b3f9d7ba658cbeab67e137ebe28425e1bc7bfcbc7"
     }
   ]
 }
