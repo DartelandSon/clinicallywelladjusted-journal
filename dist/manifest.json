@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "https://clinicallywelladjusted.com",
-  "release": "95ad56c73d26332f4d7d9d8af8f006961bf964fef69a0f4acdc733e1b40a41e0",
+  "release": "50ad07d7ef3ef91ba1e2a40b22eeac311c7ea0404f6f1f44eb35cdc978c49d42",
   "files": [
     {
       "path": "2024/12/15/solving-e-polution-one-repair-at-a-time-because-sanity-is-overrated/index.html",
@@ -64,6 +64,11 @@
       "sha256": "83ff9469b2a014eb803b3d12c900c1ca5a77c490def863b32d73a99b1a3db339"
     },
     {
+      "path": "2026/12/06/the-crutch-and-the-firewood/index.html",
+      "bytes": 5980,
+      "sha256": "b011149f3b74614ca422400939cee7b870ed73dd4745579bf0e0b9a6bd8ecd96"
+    },
+    {
       "path": "404.html",
       "bytes": 2365,
       "sha256": "1bb811ace70f28f157cd7e7324d3017b5991b38d04633fe0df4cf25b13d36c69"
@@ -75,8 +80,8 @@
     },
     {
       "path": "archive/index.html",
-      "bytes": 10842,
-      "sha256": "cc222f01cbf692881aabd76cb3487324c31df26a1ff7960378a6137c7ff280ce"
+      "bytes": 11418,
+      "sha256": "9900f53bca3591835bf1154d7cc931b20164c70f94b8391f21f5ed8319e9457d"
     },
     {
       "path": "assets/favicon.svg",
@@ -105,8 +110,8 @@
     },
     {
       "path": "feed.xml",
-      "bytes": 6325,
-      "sha256": "39e043b9bfc8d2429325f2f40e5e4e75aca5f5ea5409dade74c03178843bb8c9"
+      "bytes": 6751,
+      "sha256": "1f049690df2c13c9bd9b6f0dc7e65bca6a0967b3c7fbcef44d02e18c69e60cfd"
     },
     {
       "path": "google7807d41d479e3865.html",
@@ -115,8 +120,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 6726,
-      "sha256": "d5614f8d419c23f6a395bc6d641f8343079c413cf6e03464e6143830960da01a"
+      "bytes": 6732,
+      "sha256": "259950fcc41a556a93aa8c22046bf56bd62c16390b8c54691df5167e52a9982b"
     },
     {
       "path": "publication-check.json",
@@ -130,13 +135,13 @@
     },
     {
       "path": "search-index.json",
-      "bytes": 32308,
-      "sha256": "ab5c3a1a4d1c12aaafaab7b312782234b88cf26a28afe8934eedada2c056e2c6"
+      "bytes": 35151,
+      "sha256": "9f33f253215646cc5132044c8e95a2a678953b1ce531ead0b4c9a59cc41cb193"
     },
     {
       "path": "sitemap.xml",
-      "bytes": 1632,
-      "sha256": "21aab01bf405b810a99c768b3f9d7ba658cbeab67e137ebe28425e1bc7bfcbc7"
+      "bytes": 1728,
+      "sha256": "0069f9ad7e955417ac3ced33f5365fa08a66c635ce1818ffa789f180a6ea50f3"
     }
   ]
 }
